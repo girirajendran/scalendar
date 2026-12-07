@@ -1,5 +1,5 @@
 {
- "source": "python-holidays 0.109",
+ "source": "python-holidays 0.110",
  "years": {
   "2025": {
    "tn": [
@@ -154,15 +154,15 @@
   "2026": {
    "tn": [
     {
-     "date": "2026-01-14",
+     "date": "2026-01-15",
      "name": "Pongal"
     },
     {
-     "date": "2026-01-15",
+     "date": "2026-01-16",
      "name": "Thiruvalluvar Day"
     },
     {
-     "date": "2026-01-16",
+     "date": "2026-01-17",
      "name": "Uzhavar Thirunal"
     },
     {
@@ -329,8 +329,7 @@
     },
     {
      "date": "2027-03-10",
-     "name": "Id-ul-Fitr",
-     "estimated": true
+     "name": "Id-ul-Fitr"
     },
     {
      "date": "2027-03-22",
@@ -362,8 +361,7 @@
     },
     {
      "date": "2027-05-17",
-     "name": "Id-ul-Zuha (Bakrid)",
-     "estimated": true
+     "name": "Id-ul-Zuha (Bakrid)"
     },
     {
      "date": "2027-05-20",
@@ -371,8 +369,7 @@
     },
     {
      "date": "2027-06-16",
-     "name": "Muharram",
-     "estimated": true
+     "name": "Muharram"
     },
     {
      "date": "2027-08-15",
@@ -380,8 +377,7 @@
     },
     {
      "date": "2027-08-15",
-     "name": "Milad-un-Nabi",
-     "estimated": true
+     "name": "Milad-un-Nabi"
     },
     {
      "date": "2027-08-25",

@@ -1,5 +1,5 @@
 {
- "source": "python-holidays 0.110",
+ "source": "python-holidays 0.111",
  "years": {
   "2025": {
    "tn": [
@@ -332,7 +332,7 @@
      "name": "Id-ul-Fitr"
     },
     {
-     "date": "2027-03-22",
+     "date": "2027-03-23",
      "name": "Holi"
     },
     {
@@ -352,7 +352,7 @@
      "name": "Ram Navami"
     },
     {
-     "date": "2027-04-18",
+     "date": "2027-04-19",
      "name": "Mahavir Jayanti"
     },
     {
